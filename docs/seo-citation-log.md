@@ -1,5 +1,31 @@
 # SWL citation evidence and blockers
 
+## 9 December 2026 — verification and bounded directory check
+
+This December update supersedes the **target**, not the historical October evidence below: the current target is **50 additional free citations**. The owner's latest December ledger reports **15 submitted, including 3 independently live** (Promote Your Business, Nationwide Pages and Goodshout); the other 12 have no confirmed publication in that ledger. This run added **0 new submissions and 0 newly verified live URLs**. Those campaign totals are carried forward, not a fresh full audit of all 15 or a lifetime total. No new decline was established.
+
+### Confirmed progress
+
+- **HearBack:** Read the corrected confirmation email in SWL Hostinger INBOX, UID 192, received 8 December 2026 at 17:43 UTC. Opened its original HearBack verification destination. The rendered page showed **Email confirmed** and said the listing is being prepared, usually within 1–2 business days, with a publication email to follow. Status: **email verified, publication pending**. HearBack was already included in the 15; do not increment the submission count. Verification and claim tokens are intentionally omitted.
+- **Bizova:** Duplicate check found an existing receipt, INBOX UID 175, dated 8 December 2026 at 05:05 UTC, identifying **listing 1005**. The old confirmation link returned “That link has expired or has already been used.” This does not establish which outcome occurred or prove publication. No duplicate, fresh sign-in link, or paid priority review was requested. Next step: inspect the existing legitimate account when available, or await an approval email. The receipt describes a free review queue usually within 45 days. Do not add this pre-existing submission to the count without reconciling the December ledger.
+
+### Three fresh directory candidates checked — none submitted
+
+| Directory | Evidence and result | Next step |
+| --- | --- | --- |
+| GetBrent | https://www.getbrent.co.uk/vendor/signup advertises a free listing but requires a new password and acceptance of Terms of Service/Privacy Policy. Relevant removals category exists. Targeted mailbox search returned no matching receipt; web search did not establish an SWL record, which is not conclusive proof of absence. | Skip unattended creation. Existing-record check and owner password/terms action are needed before any submission. |
+| UK Removals Companies | https://ukremovalscompanies.co.uk/ advertised a free add-business option in search, but the live browser displayed **Error establishing a database connection**. No usable form or current free submission could be verified. | Revisit only after the site recovers; check duplicates first. |
+| My Town Local | https://www.mytownlocal.co.uk/ advertises free no-registration listings, but explicitly focuses on Thanet, Herne Bay, Whitstable, Canterbury and surrounding villages. | Excluded as a poor geographical fit for the approved South West London/Surrey service base. Do not submit merely to raise the count. |
+
+### Access and evidence limitations
+
+- The connected local Browser tool returned **Unknown tool browser.js**. This is a tool-availability error, not proof that the user's browser is offline. Cloud-browser fallback completed HearBack verification.
+- Relevant Hostinger citation messages were accessible. No customer mail bodies were read and no emails were sent.
+- The supplied Activity ledger was not exposed by an available read/write capability. Repository content before this update stopped at the October audit; existing history below is preserved. December totals are explicitly sourced to the owner's supplied update and corroborating recent chat context.
+- No new password, paid placement, reciprocal link, legal terms acceptance, CAPTCHA solution, invented legal entity or personal contact data was entered.
+- Keep the separate December 10 publication watch unchanged. The 50-additional target remains incomplete; no continuously running work is implied.
+
+
 ## Scope and counting
 
 Updated 20 October 2026. This log preserves evidence from the existing citation progress report (version 4, last modified 19 October 2026) and the checks below. It does not certify that every historical public page is still live today. The original 20-record prompt is superseded as a starting inventory, not as a new verified count.
