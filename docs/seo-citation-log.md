@@ -1,5 +1,24 @@
 # SWL citation evidence and blockers
 
+## 10 December 2026 — HearBack publication verified
+
+**December campaign: 15 submitted; 4 confirmed live; 11 publication-pending/unconfirmed.** This carries forward the supplied December ledger and changes HearBack from pending to live. It is not a fresh audit of all historical citations. **0 new submissions** were made in this batch, and no new decline was established. Target remains 50 additional free citations.
+
+### New evidence
+- **HearBack — LIVE:** https://hearback.app/listings/south-west-london-removals-raynes-park-london . Hostinger INBOX UID 194, received 9 December 2026 11:46:11 UTC, announced publication. Public page inspected in cloud browser on 10 December (Manila): South West London Removals; 30 Durham Road, Raynes Park, London SW20 0TW; phone +442080805865; website anchor destination https://www.swlremovals.co.uk/ . Description explicitly says the address is an office base, not a walk-in location. No sign-in needed. This is an existing submission becoming live, not a new citation submission.
+- **Trade Register UK — still pending:** INBOX UID 193, received 9 December 2026 06:58:41 UTC, explicitly confirms the existing submission is in its free review queue and no action is required to stay free. Its paid fast-track offer was not accepted. No duplicate submitted, private preview not counted as live. Reconcile this existing record within the December Activity ledger; do not increment the supplied 15.
+- Focused INBOX searches since 9 December for listing/approval/directory notices returned the two relevant messages above. Matching Junk search returned none. No unrelated customer message bodies read; no outgoing email.
+
+### Three further candidate checks — no submissions
+| Directory | Result / next step |
+| --- | --- |
+| FreeIndex | Official https://www.freeindex.co.uk/signup.htm confirms free registration but requires named personal fields, password/confirmation and agreement to terms. Skip unattended signup; owner must complete those steps. Exact-name search did not establish an SWL duplicate, but absence from search is not proof of no record. |
+| Thomson Local | Official product-page search evidence at https://www.thomsonlocal.com/product/freelisting describes a three-month limited free listing and paid website links; a continuing free backlink tier was not established. Form also requests personal/employment details. Excluded from this continuing zero-cost backlink batch. No application made. |
+| Scoot | https://www.scoot.co.uk/add-listing was inaccessible to web retrieval. Browser navigation failed with ERR_HTTP2_PROTOCOL_ERROR; obtaining the failed tab then hit the browser URL policy and was stopped. No site form or submission was reached. No workaround attempted. Current eligibility remains unverified; do not count or retry blindly. |
+
+The connected local Browser tool again returned Unknown tool browser.js; cloud fallback allowed public HearBack verification. Existing blocked routes were not resubmitted. No passwords, terms acceptance, CAPTCHAs, payments, reciprocal links or outreach. Earlier evidence is preserved below. The separate publication-watch task was not changed.
+
+
 ## 9 December 2026 — verification and bounded directory check
 
 This December update supersedes the **target**, not the historical October evidence below: the current target is **50 additional free citations**. The owner's latest December ledger reports **15 submitted, including 3 independently live** (Promote Your Business, Nationwide Pages and Goodshout); the other 12 have no confirmed publication in that ledger. This run added **0 new submissions and 0 newly verified live URLs**. Those campaign totals are carried forward, not a fresh full audit of all 15 or a lifetime total. No new decline was established.
