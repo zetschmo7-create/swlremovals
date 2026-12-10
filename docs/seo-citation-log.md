@@ -1,5 +1,17 @@
 # SWL citation evidence and blockers
 
+## 11 December 2026 — pending checks and three candidate reviews
+
+**No new submissions, publications or declines confirmed.** December campaign remains **15 submitted: 4 previously verified live and 11 pending/unconfirmed**. This is the carried-forward campaign ledger, not a full re-audit of historical citations. HearBack's 10 December live verification is preserved; its old verification link was not reopened.
+
+- Focused INBOX search since 10 December for listing/directory messages found UID 198 from RemovalCompanies.Reviews, received 10 December at 09:07:13 UTC. This is an invitation to claim an existing record (941), not an approval receipt or proof of a live public citation. No unrelated customer message bodies were read, and no mail was sent.
+- **TownConnect:** https://www.townconnect.co.uk/business-directory/entry/add?tc_package=free . Search advertised free/no-account entry, but the live form required acknowledgement that the Basic Listing costs **£29/year**. No zero-cost submission was established. No form data entered or payment accepted; skip until a genuinely free route is verified.
+- **TradaHQ:** https://tradahq.com/list . Free form exists with mandatory business name, category, city, WhatsApp and email. On-site exact-name search showed no business found; targeted mailbox search found no existing receipt. https://tradahq.com/terms says use means accepting its terms and describes submission declarations and publication permission. Skipped final submission under the current action-time-confirmation constraint. No business data submitted. The form does not offer a separate website field; no backlink benefit was verified.
+- **RemovalCompanies.Reviews:** https://portal.removalcompanies.reviews redirected to https://portal.removalcompanies.reviews/login with password or Google/Microsoft login. Claim invitation references an existing record, so do not create a duplicate. Sign-in required; no claim, insurance verification, lead offer, trial, account connection or outreach performed. Signed claim links are deliberately excluded from this log.
+- Local Browser tool again returned Unknown tool browser.js. Cloud browser could inspect candidate pages; this is not proof the user's local browser is offline. No CAPTCHA, new password, terms acceptance, paid purchase or reciprocal link performed.
+- The 50-additional target remains incomplete. Preserve these exclusions for future batches and check new approval emails before reattempting any existing submission.
+
+
 ## 10 December 2026 — HearBack publication verified
 
 **December campaign: 15 submitted; 4 confirmed live; 11 publication-pending/unconfirmed.** This carries forward the supplied December ledger and changes HearBack from pending to live. It is not a fresh audit of all historical citations. **0 new submissions** were made in this batch, and no new decline was established. Target remains 50 additional free citations.
