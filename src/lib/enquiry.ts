@@ -81,6 +81,16 @@ function clean(value: unknown): string {
   return typeof value === "string" ? value.trim() : "";
 }
 
+// Browser quote forms require a phone for MoveFlow forwarding, but older
+// direct API clients can still send an email-only enquiry.
+export function enquiryPhoneError(value: string, required = false): string | null {
+  const phone = value.trim();
+  if (required && !phone) return "Please enter your phone number.";
+  if (required && phone.length < 7) return "Please enter a complete phone number.";
+  if (phone.length > 40) return "Phone number is too long.";
+  return null;
+}
+
 export function validateEnquiryPayload(
   raw: Record<string, unknown>
 ): EnquiryValidationResult {
@@ -117,7 +127,8 @@ export function validateEnquiryPayload(
   if (!fullName) errors.fullName = "Please enter your full name.";
   else if (fullName.length > 120) errors.fullName = "Name is too long.";
 
-  if (phone && phone.length > 40) errors.phone = "Phone number is too long.";
+  const phoneError = enquiryPhoneError(phone);
+  if (phoneError) errors.phone = phoneError;
 
   if (!email) errors.email = "Please enter your email address.";
   else if (!EMAIL_RE.test(email) || email.length > 200) {

@@ -8,6 +8,7 @@ import { lookupPostcodeAddresses, normaliseLookupPostcode } from "@/lib/postcode
 import {
   BEDROOM_OPTIONS,
   ENQUIRY_SURVEY_WHATSAPP_HREF,
+  enquiryPhoneError,
   MOVEFLOW_CONSENT_DISCLOSURE_TEXT,
   PROPERTY_TYPES,
   TIMEFRAME_OPTIONS,
@@ -275,6 +276,7 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [succeeded, setSucceeded] = useState(false);
   const openTracked = useRef(false);
+  const phoneInput = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (openTracked.current) return;
@@ -289,6 +291,16 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
   const handleSubmit = async (event: FormEvent) => {
     event.preventDefault();
     if (submitting) return;
+
+    // This form uses noValidate to show inline messages. Validate the required
+    // phone here too before a request can send an acknowledgement or lead.
+    const phoneError = enquiryPhoneError(values.phone, true);
+    if (phoneError) {
+      setSubmitError(null);
+      setErrors({ phone: phoneError });
+      phoneInput.current?.focus();
+      return;
+    }
 
     setSubmitting(true);
     setSubmitError(null);
@@ -442,11 +454,15 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
         </div>
 
         <div>
-          <Label htmlFor={`${formId}-phone`}>Phone</Label>
+          <Label htmlFor={`${formId}-phone`} required>Phone</Label>
           <input
             id={`${formId}-phone`}
             name="phone"
+            ref={phoneInput}
             type="tel"
+            required
+            aria-invalid={errors.phone ? true : undefined}
+            aria-describedby={errors.phone ? formId + "-phone-error" : undefined}
             inputMode="tel"
             autoComplete="tel"
             // Keep digits exactly as typed — no intl widget / locale rewrite
@@ -456,7 +472,7 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
             onChange={(e) => update({ phone: e.target.value })}
           />
           {errors.phone ? (
-            <p className="mt-1 text-xs text-red-600">{errors.phone}</p>
+            <p id={formId + "-phone-error"} className="mt-1 text-xs text-red-600">{errors.phone}</p>
           ) : null}
         </div>
 

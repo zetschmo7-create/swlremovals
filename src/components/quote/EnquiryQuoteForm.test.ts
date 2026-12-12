@@ -30,3 +30,13 @@ test("both form variants render separate postcode lookups and optional manual st
     }
   }
 });
+
+test("the phone field is required in the page and modal", () => {
+  for (const variant of ["page", "modal"] as const) {
+    const html = renderToStaticMarkup(createElement(EnquiryQuoteForm, { variant }));
+    const phone = html.match(/<input[^>]*name="phone"[^>]*>/)?.[0];
+    assert.ok(phone);
+    assert.match(phone, /\brequired=""/);
+    assert.match(phone, /type="tel"/);
+  }
+});

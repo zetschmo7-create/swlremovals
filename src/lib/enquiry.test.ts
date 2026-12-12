@@ -5,6 +5,7 @@ import {
   ENQUIRY_SURVEY_WHATSAPP_URL,
   buildCustomerAcknowledgementContent,
   buildEnquiryEmailContent,
+  enquiryPhoneError,
   escapeHtml,
   firstNameFromFullName,
   validateEnquiryPayload,
@@ -33,6 +34,24 @@ describe("validateEnquiryPayload", () => {
       companyWebsite: "",
     });
     assert.equal(result.ok, true);
+  });
+
+  it("keeps email-only direct enquiries compatible while requiring a complete browser phone", () => {
+    assert.equal(enquiryPhoneError("  ", true), "Please enter your phone number.");
+    assert.equal(enquiryPhoneError("123", true), "Please enter a complete phone number.");
+    assert.equal(enquiryPhoneError("  +44 7700 900123 ", true), null);
+    assert.equal(enquiryPhoneError("x".repeat(41)), "Phone number is too long.");
+    const direct = validateEnquiryPayload({
+      fullName: "Jane Smith",
+      email: "jane@example.com",
+      propertyType: "House",
+      collectionPostcode: "SW19 1AA",
+      deliveryPostcode: "KT1 2AB",
+      bedrooms: "3",
+      timeframe: "This month",
+    });
+    assert.ok(direct.ok);
+    assert.equal(direct.data.phone, "");
   });
 
   it("rejects invalid email and marks optional blanks later in email", () => {
