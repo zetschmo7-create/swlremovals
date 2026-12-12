@@ -18,3 +18,15 @@ test("page and modal form labels target unique fields", () => {
   }
   assert.equal(labels.length, ids.length, "every rendered input/select has a label");
 });
+
+test("both form variants render separate postcode lookups and optional manual street inputs", () => {
+  for (const variant of ["page", "modal"] as const) {
+    const html = renderToStaticMarkup(createElement(EnquiryQuoteForm, { variant }));
+    for (const side of ["collection", "delivery"]) {
+      assert.match(html, new RegExp('<button[^>]*type="button"[^>]*aria-label="Find ' + side + ' address"'));
+      const field = html.match(new RegExp('<input[^>]*name="' + side + 'Address"[^>]*>'))?.[0];
+      assert.ok(field, "manual street field is visible before looking up an address");
+      assert.doesNotMatch(field, /\brequired\b/);
+    }
+  }
+});

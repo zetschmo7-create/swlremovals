@@ -8,7 +8,7 @@ const CSP = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://moveflow.cloud https://rebelgrowth.s3.us-east-1.amazonaws.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com",
   "font-src 'self' data:",
-  "connect-src 'self' https://moveflow.cloud https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com",
+  "connect-src 'self' https://moveflow.cloud https://roofing-wimbledon.co.uk https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com",
   "frame-src 'self' https://moveflow.cloud",
   "upgrade-insecure-requests",
 ].join("; ");

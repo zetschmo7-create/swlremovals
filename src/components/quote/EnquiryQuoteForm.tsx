@@ -4,6 +4,7 @@ import { useCallback, useEffect, useId, useRef, useState, type FormEvent } from 
 import { trackLeadInteraction } from "@/lib/lead-tracking";
 import { Check, Loader2, MessageCircle } from "lucide-react";
 import { getStoredAttribution } from "@/lib/attribution";
+import { lookupPostcodeAddresses, normaliseLookupPostcode } from "@/lib/postcode-address-lookup";
 import {
   BEDROOM_OPTIONS,
   ENQUIRY_SURVEY_WHATSAPP_HREF,
@@ -78,6 +79,191 @@ function Label({
       {children}
       {required ? <span className="text-green-800"> *</span> : null}
     </label>
+  );
+}
+
+type AddressLookupState =
+  | { status: "idle" | "loading" | "empty" | "error" | "invalid" }
+  | { status: "found"; addresses: string[] };
+
+function MoveAddressFields({
+  formId,
+  side,
+  postcode,
+  address,
+  errors,
+  onChange,
+}: {
+  formId: string;
+  side: "collection" | "delivery";
+  postcode: string;
+  address: string;
+  errors: Record<string, string>;
+  onChange: (patch: Partial<EnquiryFormValues>) => void;
+}) {
+  const postcodeField = side === "collection" ? "collectionPostcode" : "deliveryPostcode";
+  const addressField = side === "collection" ? "collectionAddress" : "deliveryAddress";
+  const label = side === "collection" ? "Collection" : "Delivery";
+  const addressSection = side === "collection" ? "section-collection" : "section-delivery";
+  const [lookup, setLookup] = useState<AddressLookupState>({ status: "idle" });
+  const activeRequest = useRef<AbortController | null>(null);
+  const pendingLookup = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const normalizedPostcode = normaliseLookupPostcode(postcode);
+  // Only clear addresses this lookup selected; postcode edits must not erase
+  // a manual or manually corrected address.
+  const selectedAddress = useRef<string | null>(null);
+
+  function changePostcode(value: string) {
+    if (normalizedPostcode === normaliseLookupPostcode(value)) {
+      onChange({ [postcodeField]: value });
+      return;
+    }
+    activeRequest.current?.abort();
+    activeRequest.current = null;
+    setLookup({ status: "idle" });
+    const patch: Partial<EnquiryFormValues> = { [postcodeField]: value };
+    if (selectedAddress.current !== null && selectedAddress.current === address) {
+      patch[addressField] = "";
+    }
+    selectedAddress.current = null;
+    onChange(patch);
+  }
+
+  const runLookup = useCallback(async (normalized: string) => {
+    if (activeRequest.current) return;
+    const request = new AbortController();
+    activeRequest.current = request;
+    const timeout = setTimeout(() => request.abort(), 6000);
+    setLookup({ status: "loading" });
+    try {
+      const addresses = await lookupPostcodeAddresses(normalized, request.signal);
+      if (activeRequest.current !== request) return;
+      setLookup(addresses.length ? { status: "found", addresses } : { status: "empty" });
+    } catch {
+      if (activeRequest.current === request) setLookup({ status: "error" });
+    } finally {
+      clearTimeout(timeout);
+      if (activeRequest.current === request) activeRequest.current = null;
+    }
+  }, []);
+
+  // One scheduled lookup per complete postcode. A click consumes the pending
+  // lookup so the automatic path and the button cannot send duplicate requests.
+  useEffect(() => {
+    if (!normalizedPostcode) return;
+    const timer = setTimeout(() => {
+      pendingLookup.current = null;
+      void runLookup(normalizedPostcode);
+    }, 350);
+    pendingLookup.current = timer;
+    return () => {
+      clearTimeout(timer);
+      if (pendingLookup.current === timer) pendingLookup.current = null;
+      activeRequest.current?.abort();
+      activeRequest.current = null;
+    };
+  }, [normalizedPostcode, runLookup]);
+
+  function findAddress() {
+    if (!normalizedPostcode) {
+      setLookup({ status: "invalid" });
+      return;
+    }
+    if (pendingLookup.current !== null) {
+      clearTimeout(pendingLookup.current);
+      pendingLookup.current = null;
+    }
+    void runLookup(normalizedPostcode);
+  }
+
+  const postcodeId = formId + "-" + postcodeField;
+  const addressId = formId + "-" + addressField;
+  const pickerId = addressId + "-picker";
+  const message = {
+    idle: "",
+    loading: "Looking up addresses…",
+    empty: "No addresses found. You can enter the address below.",
+    error: "Address lookup isn’t available right now. You can enter the address below.",
+    invalid: "Enter the full UK postcode to find an address.",
+  };
+
+  return (
+    <div className="min-w-0 space-y-3">
+      <div>
+        <Label htmlFor={postcodeId} required>{label} postcode</Label>
+        <div className="flex items-stretch gap-2">
+          <input
+            id={postcodeId}
+            name={postcodeField}
+            autoComplete={addressSection + " postal-code"}
+            autoCapitalize="characters"
+            spellCheck={false}
+            className={fieldClass(Boolean(errors[postcodeField])) + " min-w-0 flex-1"}
+            value={postcode}
+            onChange={(event) => changePostcode(event.target.value)}
+            required
+          />
+          <button
+            type="button"
+            aria-label={"Find " + side + " address"}
+            onClick={findAddress}
+            disabled={lookup.status === "loading" || lookup.status === "found"}
+            className="shrink-0 rounded-xl border border-green-700 px-3 text-xs font-semibold text-green-800 hover:bg-green-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700 disabled:opacity-60"
+          >
+            Find address
+          </button>
+        </div>
+        {errors[postcodeField] ? (
+          <p className="mt-1 text-xs text-red-600">{errors[postcodeField]}</p>
+        ) : null}
+        <div role="status" className="text-xs text-charcoal-muted">
+          {lookup.status === "found"
+            ? lookup.addresses.length + (lookup.addresses.length === 1 ? " address found." : " addresses found.")
+            : message[lookup.status]}
+        </div>
+      </div>
+
+      {lookup.status === "found" ? (
+        <div>
+          <Label htmlFor={pickerId}>Choose {side} address</Label>
+          <select
+            id={pickerId}
+            className={fieldClass(false)}
+            value={lookup.addresses.includes(address) ? address : ""}
+            onChange={(event) => {
+              const choice = event.target.value;
+              if (!lookup.addresses.includes(choice)) return;
+              selectedAddress.current = choice;
+              onChange({ [addressField]: choice });
+            }}
+          >
+            <option value="" disabled>Select an address…</option>
+            {lookup.addresses.map((choice) => (
+              <option key={choice} value={choice}>{choice}</option>
+            ))}
+          </select>
+        </div>
+      ) : null}
+
+      <div>
+        <Label htmlFor={addressId}>{label} street address (optional)</Label>
+        <input
+          id={addressId}
+          name={addressField}
+          autoComplete={addressSection + " street-address"}
+          maxLength={300}
+          className={fieldClass(Boolean(errors[addressField]))}
+          value={address}
+          onChange={(event) => {
+            selectedAddress.current = null;
+            onChange({ [addressField]: event.target.value });
+          }}
+        />
+        {errors[addressField] ? (
+          <p className="mt-1 text-xs text-red-600">{errors[addressField]}</p>
+        ) : null}
+      </div>
+    </div>
   );
 }
 
@@ -341,44 +527,22 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
           ) : null}
         </div>
 
-        <div>
-          <Label htmlFor={`${formId}-collectionPostcode`} required>
-            Collection postcode
-          </Label>
-          <input
-            id={`${formId}-collectionPostcode`}
-            name="collectionPostcode"
-            autoComplete="postal-code"
-            className={fieldClass(Boolean(errors.collectionPostcode))}
-            value={values.collectionPostcode}
-            onChange={(e) => update({ collectionPostcode: e.target.value })}
-            required
-          />
-          {errors.collectionPostcode ? (
-            <p className="mt-1 text-xs text-red-600">
-              {errors.collectionPostcode}
-            </p>
-          ) : null}
-        </div>
-
-        <div>
-          <Label htmlFor={`${formId}-deliveryPostcode`} required>
-            Delivery postcode
-          </Label>
-          <input
-            id={`${formId}-deliveryPostcode`}
-            name="deliveryPostcode"
-            className={fieldClass(Boolean(errors.deliveryPostcode))}
-            value={values.deliveryPostcode}
-            onChange={(e) => update({ deliveryPostcode: e.target.value })}
-            required
-          />
-          {errors.deliveryPostcode ? (
-            <p className="mt-1 text-xs text-red-600">
-              {errors.deliveryPostcode}
-            </p>
-          ) : null}
-        </div>
+        <MoveAddressFields
+          formId={formId}
+          side="collection"
+          postcode={values.collectionPostcode}
+          address={values.collectionAddress}
+          errors={errors}
+          onChange={update}
+        />
+        <MoveAddressFields
+          formId={formId}
+          side="delivery"
+          postcode={values.deliveryPostcode}
+          address={values.deliveryAddress}
+          errors={errors}
+          onChange={update}
+        />
 
         <div>
           <Label htmlFor={`${formId}-timeframe`} required>
@@ -416,43 +580,6 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
           />
           {errors.moveDate ? (
             <p className="mt-1 text-xs text-red-600">{errors.moveDate}</p>
-          ) : null}
-        </div>
-
-        <div>
-          <Label htmlFor={`${formId}-collectionAddress`}>
-            Collection street address (optional)
-          </Label>
-          <input
-            id={`${formId}-collectionAddress`}
-            name="collectionAddress"
-            autoComplete="street-address"
-            className={fieldClass(Boolean(errors.collectionAddress))}
-            value={values.collectionAddress}
-            onChange={(e) => update({ collectionAddress: e.target.value })}
-          />
-          {errors.collectionAddress ? (
-            <p className="mt-1 text-xs text-red-600">
-              {errors.collectionAddress}
-            </p>
-          ) : null}
-        </div>
-
-        <div>
-          <Label htmlFor={`${formId}-deliveryAddress`}>
-            Delivery street address (optional)
-          </Label>
-          <input
-            id={`${formId}-deliveryAddress`}
-            name="deliveryAddress"
-            className={fieldClass(Boolean(errors.deliveryAddress))}
-            value={values.deliveryAddress}
-            onChange={(e) => update({ deliveryAddress: e.target.value })}
-          />
-          {errors.deliveryAddress ? (
-            <p className="mt-1 text-xs text-red-600">
-              {errors.deliveryAddress}
-            </p>
           ) : null}
         </div>
 
@@ -518,7 +645,7 @@ export function EnquiryQuoteForm({ variant = "modal", onSuccess }: Props) {
       </button>
 
       <p className="text-xs text-charcoal-muted leading-relaxed">
-        Your details are private and only sent to SW London Removals.
+        Address lookup uses only your postcode. Your enquiry is sent to SW London Removals.
       </p>
     </form>
   );

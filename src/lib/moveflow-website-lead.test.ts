@@ -85,6 +85,30 @@ describe("buildMoveFlowWebsiteLeadPayload", () => {
     assert.equal(b!.submission_id, a!.submission_id);
   });
 
+
+  it("preserves the collection and delivery street lines independently", () => {
+    const data = {
+      ...baseData(),
+      collectionAddress: "1 Collection Lane, Wimbledon",
+      deliveryAddress: "2 Delivery Road, Kingston",
+    };
+    const result = buildMoveFlowWebsiteLeadPayload({
+      data,
+      phoneAsTyped: data.phone,
+      collectionPostcodeAsTyped: data.collectionPostcodeAsTyped,
+      deliveryPostcodeAsTyped: data.deliveryPostcodeAsTyped,
+      consentAccepted: data.consentAccepted,
+    });
+    assert.deepEqual((result?.move as Record<string, unknown>).from, {
+      postcode: "sw19 1aa",
+      address_text: data.collectionAddress,
+    });
+    assert.deepEqual((result?.move as Record<string, unknown>).to, {
+      postcode: "kt1 2ab",
+      address_text: data.deliveryAddress,
+    });
+  });
+
   it("uses exact consent wording and disclosure_shown false when unticked", () => {
     const accepted = buildMoveFlowWebsiteLeadPayload({
       data: baseData(),
