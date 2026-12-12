@@ -1,5 +1,20 @@
 # SWL citation evidence and blockers
 
+## 12 December 2026 — approval check and three fresh exclusions
+
+**0 new submissions; 0 newly verified publications; no new declines found.** December campaign stays at **15 submitted, 4 previously verified live, 11 pending/unconfirmed**. These are carried-forward campaign counts, not a fresh lifetime audit. The 50-additional target is incomplete.
+
+Focused Hostinger INBOX and Junk searches since 11 December for listing/directory messages returned no matches. No unrelated mail bodies read or outgoing mail sent. HearBack's verified publication remains recorded below; no old verification links or pending submissions were repeated.
+
+| Candidate | Current evidence and decision |
+| --- | --- |
+| Redirectory | https://redirectory.co.uk/submit-your-listing/ lists annual directory plans from £80 (Bronze). Its free classified ads run only seven days and are distinct from directory listings. Excluded from the free citation batch; no plan purchased or ad submitted. |
+| Help Me Search | https://www.helpmesearch.co.uk/add-listing offers a free name/address/description listing, but phone, email and website link each cost £1/month. Registration also requires terms agreement and a contact name. No free backlink tier established; skipped without submitting or accepting terms. |
+| Business-directory.org.uk | https://www.business-directory.org.uk/terms.php says registration accepts its terms and marketing emails; free moderation may take over six months. The add-business page was inaccessible to web retrieval. Skipped bundled marketing consent and terms acceptance; no submission or duplicate created. |
+
+The official web pages supplied enough evidence to exclude these three routes before browser interaction. No browser session, sign-in, new password, CAPTCHA, payment, reciprocal link or terms acceptance was attempted. No submission was possible in this bounded batch; pending-approval monitoring remains available. Previous evidence is preserved below.
+
+
 ## 11 December 2026 — pending checks and three candidate reviews
 
 **No new submissions, publications or declines confirmed.** December campaign remains **15 submitted: 4 previously verified live and 11 pending/unconfirmed**. This is the carried-forward campaign ledger, not a full re-audit of historical citations. HearBack's 10 December live verification is preserved; its old verification link was not reopened.
