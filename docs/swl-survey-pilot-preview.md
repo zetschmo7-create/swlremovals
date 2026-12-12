@@ -1,0 +1,9 @@
+# SWL post-enquiry survey preview
+
+This is an isolated staff preview. No public form, enquiry delivery, customer acknowledgement, MoveFlow intake, messaging, calendar, or booking behavior changes. The preview prompts for a bedroom count and a full-house yes/no answer, then offers mock availability only for a full move from a 3+ bedroom home. The displayed fallback links use SWL's existing public contact details.
+
+For staff QA, set the server-only `SWL_SURVEY_PILOT_PREVIEW=1` for **local development or an isolated Vercel Preview environment** with the existing Jarvis staff access configured. Sign in at `/admin/jarvis` and open `/admin/survey-pilot` in that same session. This route returns not found without a valid signed staff cookie, without the explicit environment setting, or in Vercel Production, regardless of query parameters. Do not deploy the preview to production.
+
+Try the four scenarios above the form: Available slots, No slots, Lookup error and Timeout. Use 3 bedrooms + Yes to look up slots. Select a sample time to see the preview-only selection notice. Then try 2 bedrooms and a less-than-full move to see that it uses the fallback without looking up availability. The timeout is 2.2 seconds. No real records are read or sent by the demo itself; the contact buttons only open the brand's normal contact channels if deliberately clicked.
+
+The reusable component takes `lookupSlots({ bedrooms, fullHouse, signal })`, resolving `{ slots: [{ startAt, endAt }] }` with timezone-bearing ISO timestamps. It formats the earliest three distinct future times in Europe/London. Optional `initialBedrooms` pre-fills the count already collected by the enquiry. Optional `onSelectSlot` means selection only, not confirmation. No MoveFlow service, auth forwarding, booking confirmation, or customer enablement is present in this patch.
