@@ -1,5 +1,20 @@
 # SWL citation evidence and blockers
 
+## 13 December 2026 — approval check and three fresh directory routes
+
+**0 new submissions; 0 newly verified publications; no new declines established.** The December campaign remains **15 submitted, 4 previously verified live, 11 pending/unconfirmed**. These are carried-forward campaign counts, not a fresh lifetime audit. The 50-additional target remains incomplete.
+
+Focused Hostinger INBOX and Junk searches since 12 December for listing/directory and approved/published messages returned no matches. No unrelated message bodies were read and no outbound mail sent. HearBack's already verified publication was not counted again; no verification link was repeated.
+
+| Candidate | Observed result / next step |
+| --- | --- |
+| Smart Business Directory | https://www.smartbusinessdirectory.co.uk/advertise-your-business/ confirms a continuing £0 basic listing including website and description. The live https://www.smartbusinessdirectory.co.uk/business-advertising/ form requires first name, new password and explicit terms agreement. Skipped without entering business data or accepting terms. Before owner-assisted signup, check duplicates and existing receipts; no submission/count increment. |
+| Van Movers Near Me | https://vanmoversnearme.co.uk/ advertised free removals listings in search, but browser navigation failed with ERR_HTTP2_PROTOCOL_ERROR. Acquiring the failed tab then met a browser URL-policy rejection; stopped without a workaround. No usable form, duplicate check, current free tier or submission established. |
+| Think Local First | https://www.local-first.co.uk/add-your-business/free-listing offers one free home-town listing; additional towns cost £10. The mandatory town selector does not include Raynes Park, Wimbledon, Merton or London. No accurate base-location selection established, so skipped without substituting a service-area town or submitting. Reconsider only if the actual home-town option becomes available; check duplicates before any future submission. |
+
+The local Browser tool returned Unknown tool browser.js; cloud browser inspected the two accessible forms. This does not establish that the user's browser is offline. No new password, sign-in, CAPTCHA, binding agreement, payment or reciprocal link was attempted. No forms were submitted and no duplicates created. This bounded three-candidate batch is complete; existing evidence below is preserved.
+
+
 ## 12 December 2026 — approval check and three fresh exclusions
 
 **0 new submissions; 0 newly verified publications; no new declines found.** December campaign stays at **15 submitted, 4 previously verified live, 11 pending/unconfirmed**. These are carried-forward campaign counts, not a fresh lifetime audit. The 50-additional target is incomplete.
