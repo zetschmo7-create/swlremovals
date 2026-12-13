@@ -1,5 +1,18 @@
 # SWL citation evidence and blockers
 
+## 13 December 2026 — follow-up publication reconciliation
+
+**Approved Business: previously pending, now public.** Retrieved https://www.approvedbusiness.co.uk/companies/south-west-london-removals on 13 December. The public page identifies South West London Removals, 30 Durham Rd, Raynes Park, London SW20 0TW; its description includes 020 8080 5865 and info@swlremovals.co.uk. This resolves the historical ApprovedBusiness pending record (145122). A clickable backlink was not established in the retrieved page, so this is confirmed as a live citation, not a verified backlink. Historical October tables below are preserved as dated snapshots, not current statuses.
+
+**Existing additional profile discovered:** https://www.manandvan.trade/company/south-west-london-removals-merton/ is public and identifies SWL, Merton/Raynes Park and swlremovals.co.uk. The phone is masked in retrieved content; full-number accuracy and a clickable backlink remain unverified. The page dates its details to 19 November 2026, so do not count this as new December work or equate it with Man-and-Van.org. It includes unsupported experience/service claims beyond the approved submission brief; do not propagate them. Its advertised new listing route costs £4.90 + VAT/year. No claim, purchase, review request, contact or duplicate was made.
+
+December campaign count remains **15 submitted, 4 previously verified live, 11 pending/unconfirmed**; the Approved Business change belongs to the earlier campaign. No fresh lifetime count is certified, and no new decline was established.
+
+Focused FindNear INBOX/Junk searches since 8 December returned no matches. The Noticed/RemovalsCompany INBOX search returned only the old Noticed login-code header (UID184); its body/code was not read or used. Targeted public searches did not establish live pages for FindNear, Noticed or RemovalsCompany; absence from search is not proof of rejection. Preserve pending states and do not resubmit FindNear.
+
+No new directory submissions were attempted in this follow-up, and today's three-candidate checks were not repeated. Public retrieval provided the evidence above without sign-in or browser interaction. No mail sent, credentials entered, terms accepted, CAPTCHA solved or payment made.
+
+
 ## 13 December 2026 — approval check and three fresh directory routes
 
 **0 new submissions; 0 newly verified publications; no new declines established.** The December campaign remains **15 submitted, 4 previously verified live, 11 pending/unconfirmed**. These are carried-forward campaign counts, not a fresh lifetime audit. The 50-additional target remains incomplete.
