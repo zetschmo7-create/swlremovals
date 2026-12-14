@@ -1,5 +1,17 @@
 # SWL citation evidence and blockers
 
+## 15 December 2026 — publication recheck and three directory routes
+
+**0 new confirmed submissions. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** These are carried-forward campaign counts, not a fresh lifetime audit. No new decline or approval was established.
+
+- **Whito — existing live listing reverified, not a new status change or December submission:** https://whito.co.uk/removal-companies/south-west-london-removals/ . Public page shows South West London Removals, Raynes Park/London, 020 8080 5865 and a clickable canonical www.swlremovals.co.uk link. The earlier October log already recorded Whito live at the older /removal-companies/directory/ path. Today's check records the current public URL; do not increment counts.
+- **Fyple — sign-in blocker:** https://www.fyple.co.uk/ advertises adding a business for free, but its Add company route redirects to https://www.fyple.co.uk/login/ and requires email/password. No account creation, credentials or submission attempted. Exact-domain search did not surface a SWL result, but this is not an exhaustive on-site duplicate check. Next step requires an existing authenticated session/user sign-in and duplicate check.
+- **Construction.co.uk — CAPTCHA and free-tier uncertainty:** https://www.construction.co.uk/submitsite.aspx has a Basic Directory Listing product option, but the form does not establish that this option costs zero. Browser inspection showed a reCAPTCHA before Send. No fields entered or submission attempted. Next step requires confirming the actual free tier, suitability/category and duplicates, plus user completion/required confirmation of CAPTCHA.
+- **LocalLife — access unfinished:** https://www.locallife.co.uk/ failed in the cloud browser with net::ERR_HTTP2_PROTOCOL_ERROR. Attempt to inspect the resulting tab was denied by browser URL policy; stopped with no workaround. No listing or submission inspected. Duplicate check remains incomplete.
+- **Relevant email check:** targeted Hostinger INBOX/Junk searches since 14 December using listing/directory criteria returned no matching messages. No new approval or decline identified; unrelated mail was not read.
+- **HearBack:** previously verified and counted live. Public web retrieval failed in this run, which is not evidence of removal or decline; retained prior verified status and did not reopen its old verification link.
+- **Access:** connected Browser plugin returned MCP -32001 Unknown tool(browser.js). Cloud fallback was used for public directory forms only. No new passwords, CAPTCHA solving, binding terms acceptance, paid purchases, reciprocal links or outgoing emails.
+
 ## 14 December 2026 — duplicate discovered and free-tier checks
 
 **0 new confirmed submissions. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** These carried-forward campaign counts are not a fresh lifetime audit. No new decline or approval established.
