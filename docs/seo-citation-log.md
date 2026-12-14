@@ -1,5 +1,16 @@
 # SWL citation evidence and blockers
 
+## 14 December 2026 — duplicate discovered and free-tier checks
+
+**0 new confirmed submissions. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** These carried-forward campaign counts are not a fresh lifetime audit. No new decline or approval established.
+
+- **Big Red Directory — existing live citation, correction unfinished:** https://www.bigreddirectory.com/south-west-london-removals-cottenham-park . On-site exact-name search found one existing venue (2499146), preventing a duplicate. Public browser page shows old phone 020 3026 7324, incomplete address Durham Road, Cottenham Park SW20 0TW, no visible website link and explicitly unconfirmed default opening hours. Edit dialog contains the SWL website but says a reciprocal link MUST be provided. No edit submitted or reciprocal link added. Record requires canonical address/phone correction and website visibility resolution through a non-reciprocal route. Do not count as a new December citation or backlink.
+- **ItsOnTheMove — reciprocal-link blocker:** https://www.itsonthemove.com/new_listing.asp advertises free permanent listings. Exact-domain web search and targeted INBOX/Junk searches found no existing record/receipt. Entered canonical website, SWL email and Removal and Relocation Services category into the preliminary free form. The next page, https://www.itsonthemove.com/listing_gold.asp?free=true&initialadd=true , requires selecting another directory to link to, inserting its HTML on the SWL website and supplying the linking page for manual/daily checks. Stopped before final Submit Listing. Site-generated description contained unsupported claims and was not submitted. This is unfinished, not a confirmed submission; verify any subsequent receipt before reattempting.
+- **UK Business List — limited free backlink:** https://www.ukbusinesslist.co.uk/listing-plans/ explicitly limits Basic website links to 90 days, with continuing annual plans paid. Excluded from the continuing free-backlink batch; no signup or purchase attempted.
+- Focused Hostinger INBOX/Junk searches since 13 December for listing/directory messages produced no relevant approval or verification email. One unrelated marketing header matched; its body was not read. No mail sent.
+- Local Browser returned Unknown tool browser.js; cloud browser inspected forms and public existing entry. No password, sign-in, CAPTCHA, binding agreement, purchase or reciprocal link completed. Earlier records preserved; target50 additional remains incomplete.
+
+
 ## 13 December 2026 — follow-up publication reconciliation
 
 **Approved Business: previously pending, now public.** Retrieved https://www.approvedbusiness.co.uk/companies/south-west-london-removals on 13 December. The public page identifies South West London Removals, 30 Durham Rd, Raynes Park, London SW20 0TW; its description includes 020 8080 5865 and info@swlremovals.co.uk. This resolves the historical ApprovedBusiness pending record (145122). A clickable backlink was not established in the retrieved page, so this is confirmed as a live citation, not a verified backlink. Historical October tables below are preserved as dated snapshots, not current statuses.
