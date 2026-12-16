@@ -1,5 +1,16 @@
 # SWL citation evidence and blockers
 
+## 17 December 2026 — three new candidates excluded; pending check unchanged
+
+**0 new confirmed submissions or publications. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** These carried-forward figures are not a fresh lifetime audit. No new decline established.
+
+- **Removal Mate — paid listing, excluded:** https://removalmate.co.uk/for-business . Official page distinguishes free removal-company account registration for purchasing leads from a public directory listing: £10/month, live only after payment, explicitly no free listing. Did not create an account, buy leads or purchase a listing. Homepage/free-registration wording does not establish a free citation.
+- **DigiLondon — paid-only submission, excluded:** https://digilondon.co.uk/suggest.php?action=addlink . Regular listing £5.95, Express £14.95, Premium £49.95/year. Form also requires a new username/password and human-verification challenge. No submission, credentials or challenge action attempted. Exact-name web search did not establish an existing SWL profile; no exhaustive on-site duplicate check was needed after the pricing exclusion.
+- **London Businesses — demonstration form, excluded:** https://www.londonbusinesses.co.uk/list-your-business/ . Official indexed page explicitly says its form only validates entries locally and does not send or store enquiries; listing fees are also not confirmed, only enquiry submission is described as free. Direct web opening failed, but stronger web search retrieved the official explanation. No form completed; a simulated success would not be a submission receipt.
+- **Pending publication checks:** exact-name/domain searches on RemovalsCompany.co.uk, Man-and-Van.org and noticed.uk did not establish a public SWL page. This is not proof of rejection; existing pending states preserved. No duplicate or repeat outreach sent. Manandvan.trade is a different, already logged existing listing.
+- **Relevant mailbox:** targeted INBOX/Junk searches since 16 December using listing/directory criteria returned no matches. No new approval or rejection identified; unrelated mail bodies were not read.
+- **Access:** connected Browser plugin returned MCP -32001 Unknown tool(browser.js). All three exclusions were established from public first-party evidence, so no cloud form session was necessary. No payments, account creation, CAPTCHA actions, binding terms acceptance, reciprocal links or outbound emails.
+
 ## 16 December 2026 — Locally publication confirmed; three fresh routes assessed
 
 **0 new submissions. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** Locally is an older October submission, now publicly confirmed live; it does not increase the December additional-citation count. No new decline established. No full lifetime recount performed.
