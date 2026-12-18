@@ -1,5 +1,16 @@
 # SWL citation evidence and blockers
 
+## 18 December 2026 — eligibility checks and duplicate prevention
+
+**0 new submissions, publications or declines confirmed. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** Carried-forward campaign figures, not a fresh lifetime audit.
+
+- **UK Small Business Directory — invitation and terms blocker:** https://www.uksmallbusinessdirectory.co.uk/advertising/free-listing.php freshly retrieved official page says free listings are invite-only; the request asks for contact name, business details and agreement to terms. No invitation requested or agreement accepted. Do not confuse free registration with a confirmed listing. Next step requires owner handling of required terms and an invite, followed by duplicate checking.
+- **Business Directory UK — reciprocal link excluded:** https://www.business-directory-uk.co.uk/business-links-step-1.php . Official search evidence explicitly requires a reciprocal website link before a free listing, with review potentially taking six months. Direct retrieval failed; stronger search confirmed the official condition. No form submission or website link added.
+- **InUKLocal — current route unverified:** https://www.inuklocal.co.uk/free-advertising.aspx could not be retrieved. Stronger search found only third-party historical signup instructions, not current first-party free availability. No account, submission or duplicate created. Do not rely on old directory lists as evidence that this route still works.
+- **FreeLinkDirectory — duplicate prevented:** ledger already records listing 2919144 at https://www.freelinkdirectory.co.uk/listing/south-west-london-removals-cottenham-park . Detail retrieval failed in this run; official indexed category/location pages still show SWL, but they do not freshly verify full contact accuracy. Preserve prior status/date; no new submission or December count increment.
+- **Mailbox:** targeted Hostinger INBOX and Junk searches since 17 December, subject listing/body directory, returned no matching messages. No new approval/rejection identified; unrelated email bodies were not read.
+- **Access:** connected Browser plugin returned MCP -32001 Unknown tool(browser.js). No eligible form remained after the public eligibility checks; no cloud UI session needed. No credentials, payments, binding terms acceptance, CAPTCHA actions, reciprocal links or outbound messages used.
+
 ## 17 December 2026 — three new candidates excluded; pending check unchanged
 
 **0 new confirmed submissions or publications. December campaign remains 15 submitted, 4 previously verified live, 11 pending/unconfirmed.** These carried-forward figures are not a fresh lifetime audit. No new decline established.
