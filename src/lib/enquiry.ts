@@ -60,7 +60,7 @@ export const ENQUIRY_RECIPIENTS = [
 ] as const;
 
 /** Optional in-person survey WhatsApp (thank-you screen + customer acknowledgement). */
-export const ENQUIRY_SURVEY_WHATSAPP_NUMBER = "447522908555";
+export const ENQUIRY_SURVEY_WHATSAPP_NUMBER = "447520636509";
 
 export const ENQUIRY_SURVEY_WHATSAPP_HREF =
   `https://wa.me/${ENQUIRY_SURVEY_WHATSAPP_NUMBER}?text=` +
