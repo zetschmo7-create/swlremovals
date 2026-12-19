@@ -153,9 +153,9 @@ describe("buildCustomerAcknowledgementContent", () => {
     );
     assert.match(text, new RegExp(ENQUIRY_SURVEY_WHATSAPP_URL));
     assert.match(text, /Kind regards,\nSouth West London Removals/);
-    assert.equal(ENQUIRY_SURVEY_WHATSAPP_NUMBER, "447522908555");
+    assert.equal(ENQUIRY_SURVEY_WHATSAPP_NUMBER, "447520636509");
     assert.match(html, /Message us on WhatsApp/);
-    assert.match(html, /wa\.me\/447522908555/);
+    assert.match(html, /wa\.me\/447520636509/);
     assert.doesNotMatch(html, /<script>/);
     assert.match(html, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
     assert.doesNotMatch(text, /moveflow/i);
