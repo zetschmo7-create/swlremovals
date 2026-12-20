@@ -1,5 +1,16 @@
 # SWL citation evidence and blockers
 
+## 21 December 2026 — three fresh routes checked; no count change
+
+**0 new submissions, publications or declines confirmed.** Carry forward December baseline **15 submitted / 4 previously verified live / 11 pending-unconfirmed**, with Removals Atlas separately awaiting owner verification call and reconciliation against the original incomplete ledger. No fresh lifetime recount.
+
+- **BizBranches — login required:** https://bizbranches.uk/ confirms a free UK listing, but https://bizbranches.uk/add explicitly requires login/account creation before adding. No account or submission attempted. Next step requires legitimate authenticated access followed by on-site duplicate checking.
+- **TorusLookup — sign-in required:** https://toruslookup.com/list-your-business.php confirms free permanent local-business listings. Its Add your business destination https://toruslookup.com/listing-edit.php redirects to https://toruslookup.com/login.php . No sign-in or account creation attempted. Next step requires authenticated access, then duplicate/category checks.
+- **ListAllBusiness UK — terms confirmation required:** https://listallbusiness.com/uk/add-business/ offers a free submission form. https://listallbusiness.com/terms/ (updated 3 December 2026) explicitly says submitting binds the submitter to its terms. Skipped under the task's action-time-confirmation restriction; no form submitted or terms accepted. The form additionally requires an official logo and complete physical address, automatically geocoded for map directions; service-area/no-walk-in suitability must be resolved before submission. Optional legal entity/registration/year fields were not filled or inferred.
+- **Duplicate scope:** ledger contains no entries for these three candidates. Combined exact-domain SWL website search returned no matches; this does not establish absence of existing records. Full on-site duplicate checks remain unfinished because submission requirements already block this unattended run. No duplicate created.
+- **Mailbox:** targeted Hostinger INBOX searches since 20 December for listing/directory, approved/verification and declined/rejected returned no matches; targeted Junk listing/directory search also empty. No unrelated messages read or outbound messages sent. HearBack verification remains previously completed; old verification link not reopened.
+- **Access:** connected Browser plugin again returned MCP -32001 Unknown tool(browser.js). This is tool unavailability, not evidence the user's browser is offline. Official public pages established blockers without cloud UI. No credentials, CAPTCHA actions, paid services, reciprocal links or binding agreement acceptance.
+
 ## 20 December 2026 — Atlas now requires a verification call
 
 **0 new submissions, live publications or declines confirmed in this run.** Preserve the carried-forward December baseline of **15 submitted / 4 previously verified live / 11 pending-unconfirmed**. Removals Atlas remains separately tracked pending reconciliation with the incomplete original 15-entry ledger; it now requires owner action before publication. These are not freshly audited lifetime totals.
