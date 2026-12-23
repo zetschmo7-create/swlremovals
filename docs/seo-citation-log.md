@@ -1,5 +1,17 @@
 # SWL citation evidence and blockers
 
+## 23 December 2026 — three fresh eligibility checks; no count change
+
+**0 new submissions, publications or declines confirmed.** December baseline remains **15 submitted / 4 previously verified live / 11 pending-unconfirmed**, with Removals Atlas separately awaiting owner verification and reconciliation. No lifetime audit or total recalculation.
+
+- **Nextdoor — free Business Page, account access needed:** https://business.nextdoor.com/en-gb/getting-started/business-page freshly retrieved official guidance confirms free business pages for local/home-service businesses and instructs the representative to create an account or sign in before claiming/creating. No sign-in, new credentials, page creation, posts or review requests attempted. Next step is legitimate authenticated access and name/location duplicate checking; do not create a separate page without that check.
+- **SeekaHost directory — free listing, new password blocker:** https://directory.seekahost.com/faq official indexed guidance confirms free directory listing and agreement to terms; https://directory.seekahost.com/business/register visibly requires Password and Confirm Password. No account created, credentials entered or terms accepted. Its hosting-related listing services are separate; no hosting purchase or paid plan considered.
+- **EnrollBusiness — current first-party route unverified:** https://gb.enrollbusiness.com/CreateBusinessProfile could not be retrieved. Stronger search returned third-party submission guides, not accessible current first-party free-tier/form evidence. No submission or account action. Next step is an accessible official route and verification of cost, requirements and duplicates; historic SEO guides are insufficient proof.
+- **Duplicate scope:** no entries for these three candidates in the saved ledger. Exact SWL domain/name searches did not surface matching records, which is not proof of absence; full on-site duplicate checks remain unfinished. No duplicate created.
+- **Removals Atlas reminder only:** Hostinger INBOX UID 232 received 22 December 2026 at 09:30:02 UTC, subject “Quick question about South West London Removals”, repeats the existing request for a 20-minute verification call. Status unchanged, no publication/decline, no call booked or reply sent; personalized scheduling URL omitted.
+- **Mailbox scope:** targeted INBOX and Junk searches since 22 December for listing/directory returned none; approved/verification search returned only UID 232; declined/rejected search returned none. Only the relevant Atlas body was read.
+- **Access:** connected Browser plugin returned MCP -32001 Unknown tool(browser.js). Public evidence established account blockers and the remaining eligibility uncertainty without cloud UI. No paid services, credentials, CAPTCHA actions, terms acceptance, reciprocal links or outbound messages.
+
 ## 22 December 2026 — British Lookup and Yell public records verified
 
 **0 new submissions. Two historical records now have fresh public verification:** British Lookup moves from historical pending to live; Yell moves from unable-to-reverify to live. These are existing records, not additional December submissions. Preserve December baseline **15 submitted / 4 previously verified live / 11 pending-unconfirmed**, plus separately tracked Removals Atlas awaiting owner verification/reconciliation. No lifetime recount and no new decline established.
