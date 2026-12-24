@@ -1,5 +1,17 @@
 # SWL citation evidence and blockers
 
+## 24 December 2026 — existing Listed Locally record found with old phone; three eligibility checks
+
+**0 new submissions, confirmed corrections, publications of pending records or declines.** December baseline remains **15 submitted / 4 previously verified live / 11 pending-unconfirmed**, with Removals Atlas separately awaiting owner verification and reconciliation. This is not a fresh lifetime audit.
+
+- **Listed Locally — previously unlogged existing public citation, correction outstanding:** https://listedlocally.co.uk/business/south-west-london-removals was retrieved directly through web research. It shows South West London Removals, 30 Durham Rd, Raynes Park, London SW20 0TW and a clickable swlremovals.co.uk website, but the old **02030267324** telephone. Correct approved telephone: **02080805865**; preferred website: **https://www.swlremovals.co.uk/**. The public record is unclaimed and has a Report incorrect info control. Browser inspection of that correction route remained at Cloudflare “Performing security verification”; no CAPTCHA interaction, claim, correction submission, account creation or duplicate listing attempted. Next step: use the existing record's correction route when accessible, replacing the old phone and standardising the website. Distinct from Locally.co.uk. This existing discovery is **not** an additional campaign submission and does not increase the 15 baseline.
+- **2findlocal — zero-cost new submission not established:** https://www.2findlocal.com/listing-policy (page updated 21 December 2026) says new submissions can carry a fee, currently $2.50, with a 30-day claim/manage period. No payment or submission attempted. A free new route was not confirmed.
+- **A-Z Business Finder — free basic listing but new credentials required:** official pricing advertises a free basic option; https://www.a-zbusinessfinder.com/register.php requires first/last name, username and new password plus confirmation. Skipped account creation; no invented personal name, password entry or acceptance of terms.
+- **LocalStore — current eligibility could not be verified:** https://www.localstore.co.uk/admin/user-login/ could not be retrieved. Search supplied historical third-party instructions, insufficient to establish a current free first-party submission route. No submission attempted.
+- Focused SWL/domain searches did not surface a usable matching record on those three new candidates; this was not an exhaustive duplicate clearance, and none was submitted.
+- **Relevant mail checks:** Hostinger INBOX and Junk searches since 23 December 2026 for listing/directory messages, plus INBOX approved/verification and declined/rejected searches, returned no matches. No new relevant message body or verification link opened; no outbound email sent.
+- The connected local Browser tool returned “Unknown tool (browser.js)”; this establishes tool unavailability in this run, not that the owner's browser is offline. Cloud Browser was used only to inspect the existing Listed Locally correction workflow. No paid placement, reciprocal link, binding terms, sign-in or CAPTCHA performed.
+
 ## 23 December 2026 — three fresh eligibility checks; no count change
 
 **0 new submissions, publications or declines confirmed.** December baseline remains **15 submitted / 4 previously verified live / 11 pending-unconfirmed**, with Removals Atlas separately awaiting owner verification and reconciliation. No lifetime audit or total recalculation.
