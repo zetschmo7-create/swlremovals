@@ -1,5 +1,17 @@
 # SWL citation evidence and blockers
 
+## 26 December 2026 — pending checks and three fresh route reviews
+
+**0 new submissions, confirmed corrections, publications or declines.** December working baseline remains **15 submitted / 4 previously verified live / 11 pending-unconfirmed**, with Removals Atlas separately awaiting owner verification and reconciliation. Not a fresh lifetime audit.
+
+- **Mailbox:** focused INBOX/Junk listing/directory searches since 25 December, plus INBOX approved/verification and declined/rejected searches, returned only Inside Reach UID244 (25 December 2026 01:53 UTC). Read-only inspection confirms this is a marketing introduction referencing the existing complimentary listing, not a new approval, verification request or decline. No reply, unsubscribe or outreach performed. Other searches returned no matches.
+- **Pending publication watch:** exact-name/domain searches for Noticed, Bizova and RemovalsCompany did not establish a matching public SWL page. Search absence is not rejection. Kept existing pending states and did not resubmit or use old verification links. HearBack was already verified in earlier evidence; UID192 was not replayed.
+- **Lacartes:** https://www.lacartes.com/business advertises a free business page and links List Your Company to https://www.lacartes.com/post/business . Retrieval of that route showed general site content, not a usable submission form. https://www.lacartes.com/login/ displays email/password login and registration. No legitimate session was available through the connected browser tool; skipped account access and new credentials. Next step is an existing owner-authenticated session and on-site duplicate check before any listing action.
+- **Cityvisitor:** indexed first-party category content advertises a free listing/postcode flow, but current direct retrieval of https://www.cityvisitor.co.uk/ and the indexed category page failed. Current usable submission conditions and no-cost availability could not be verified; no submission attempted. Do not treat old indexed wording as proof of a working free route.
+- **Citiservi UK:** https://www.citiservi.co.uk/ was inaccessible through public retrieval; searches yielded third-party/historical material, insufficient to establish current UK free listing eligibility. No account or submission attempted.
+- Focused SWL domain searches across these three candidates returned no matching records. This is not exhaustive duplicate clearance.
+- Connected local Browser returned Unknown tool (browser.js). No claim that the owner's browser is offline. No paid services, credentials, CAPTCHA, terms acceptance, reciprocal links or outbound messages used. Existing evidence preserved.
+
 ## 25 December 2026 — three fresh routes checked; no count change
 
 **0 new submissions, confirmed corrections, publications or declines.** December working baseline remains **15 submitted / 4 previously verified live / 11 pending-unconfirmed**; Removals Atlas remains separately subject to owner verification and reconciliation. This run did not establish a fresh lifetime total.
